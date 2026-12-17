@@ -1,0 +1,188 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #f6f7fc;
+  color: #25243a;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+/* MAIN LAYOUT */
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.page-content {
+  width: 100%;
+  padding: 30px;
+}
+
+/* SIDEBAR */
+
+.udaan-sidebar {
+  width: 270px;
+  min-width: 270px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 16px;
+  background: linear-gradient(180deg, #aeb9fa, #a4b2f5);
+  overflow: hidden;
+}
+
+.udaan-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 10px;
+  margin-bottom: 60px;
+}
+
+.udaan-brand-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: #26366f;
+  color: white;
+  border-radius: 12px;
+}
+
+.udaan-brand h2 {
+  color: #192957;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.udaan-brand h2 span {
+  color: #344b91;
+}
+
+.udaan-brand p {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #43538d;
+  margin-top: 4px;
+  font-weight: 700;
+}
+
+.udaan-menu-title {
+  padding-left: 13px;
+  margin-bottom: 15px;
+  color: #526197;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.udaan-menu nav {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.udaan-menu-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 50px;
+  padding: 0 14px;
+  border-radius: 10px;
+  color: #344477;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.udaan-menu-link:hover:not(.active) {
+  background: rgba(255,255,255,0.3);
+}
+
+.udaan-menu-link.active {
+  background: #596fca;
+  color: white;
+  font-weight: 700;
+}
+
+.udaan-menu-link.active svg {
+  color: white;
+}
+
+.udaan-sidebar-bottom {
+  margin-top: auto;
+}
+
+.udaan-sidebar-footer {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 15px 8px;
+  border-top: 1px solid rgba(54,69,130,0.15);
+  color: #46568a;
+  font-size: 10px;
+}
+
+.udaan-online-dot {
+  width: 8px;
+  height: 8px;
+  background: #238b65;
+  border-radius: 50%;
+}
+
+/* SIDEBAR RESPONSIVE */
+
+@media (max-width: 760px) {
+  .udaan-sidebar {
+    width: 76px;
+    min-width: 76px;
+    padding: 20px 8px;
+  }
+
+  .udaan-brand {
+    justify-content: center;
+    padding: 0;
+    margin-bottom: 40px;
+  }
+
+  .udaan-brand > div:last-child,
+  .udaan-menu-title,
+  .udaan-menu-link span,
+  .udaan-sidebar-footer {
+    display: none;
+  }
+
+  .udaan-menu-link {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .page-content {
+    padding: 18px;
+  }
+}
